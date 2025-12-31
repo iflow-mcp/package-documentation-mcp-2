@@ -1,5 +1,5 @@
 {
-  "name": "@cdugo/docs-fetcher-mcp",
+  "name": "@iflow-mcp/cdugo-docs-fetcher-mcp",
   "version": "1.0.0",
   "description": "MCP server that fetches package documentation from multiple language ecosystems for LLMs like Claude without requiring API keys",
   "main": "build/index.js",
